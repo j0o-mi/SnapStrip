@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>SnapStrip Privacy Policy</title>
+<meta name="description" content="Privacy Policy for SnapStrip, a Windows photobooth app that uploads photo strips to the owner's Google Drive.">
+<style>
+  :root { --bg:#faf7f2; --ink:#1f1d1a; --muted:#6b665e; --accent:#d9534f; --line:#e7e1d6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg:#161513; --ink:#f3efe8; --muted:#a39d92; --accent:#ef7a76; --line:#33302b; }
+  }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; background:var(--bg); color:var(--ink); line-height:1.65; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 20px; }
+  h1 { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 6px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; }
+  .meta { color: var(--muted); margin-bottom: 24px; }
+  a { color: var(--accent); }
+  ul { padding-left: 20px; }
+  li { margin: 6px 0; }
+  footer { margin-top: 40px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+  <p><a href="index.html">&larr; Back to SnapStrip</a></p>
+  <h1>Privacy Policy</h1>
+  <p class="meta">SnapStrip &middot; Last updated: December 18, 2026</p>
+
+  <p>SnapStrip is a Windows desktop photobooth application. This policy explains what information the app uses, how it uses it, and how it uses Google user data.</p>
+
+  <h2>Information the app handles</h2>
+  <ul>
+    <li><strong>Photos</strong> captured by the webcam during a photobooth session, and the photo strips composed from them.</li>
+    <li><strong>Local records</strong> about each session (such as file names and timestamps) stored in a SQLite database on the computer running the app.</li>
+    <li><strong>Google account authorization</strong>, in the form of an access token stored on the computer, which lets the app upload to the owner's Google Drive.</li>
+  </ul>
+  <p>SnapStrip does not ask guests for their name, email address, phone number, or any other personal details.</p>
+
+  <h2>How Google user data is used</h2>
+  <p>SnapStrip connects to the Google Drive API using the <code>drive.file</code> scope. The app uses this access only to:</p>
+  <ul>
+    <li>upload the photo strips that SnapStrip itself creates to the owner's Google Drive, and</li>
+    <li>create a share link for each uploaded strip, which is shown as a QR code on the printed strip.</li>
+  </ul>
+  <p>With the <code>drive.file</code> scope, the app can only access files it created. It cannot see, read, modify, or delete any other files in the Google account.</p>
+
+  <h2>Use and sharing of data</h2>
+  <ul>
+    <li>Google user data is used only to provide the upload and QR code features described above.</li>
+    <li>We do not sell, rent, or trade any data.</li>
+    <li>We do not share Google user data with third parties, and we do not use it for advertising.</li>
+    <li>We do not use Google user data to train artificial intelligence or machine learning models.</li>
+    <li>The app does not send photos or any other data to any server operated by us. Photos go only to the owner's own Google Drive.</li>
+  </ul>
+  <p>Anyone who has a strip's share link or scans its QR code can view that strip. Guests should keep this in mind when they take their photos.</p>
+
+  <h2>Storage and retention</h2>
+  <p>Photos and session records are stored on the computer running SnapStrip and in the owner's Google Drive. The owner controls this data and can delete it at any time from the computer or from Google Drive. Deleting a file from Drive stops its share link from working.</p>
+
+  <h2>Revoking access</h2>
+  <p>The owner can remove SnapStrip's access to their Google account at any time at <a href="https://myaccount.google.com/permissions" rel="noopener">myaccount.google.com/permissions</a>.</p>
+
+  <h2>Children</h2>
+  <p>SnapStrip is not directed at children and does not knowingly collect personal information from them.</p>
+
+  <h2>Changes to this policy</h2>
+  <p>If this policy changes, the updated version will be posted on this page with a new date.</p>
+
+  <h2>Contact</h2>
+  <p>Questions about this policy can be sent to <a href="mailto:YOUR_EMAIL@gmail.com">YOUR_EMAIL@gmail.com</a>.</p>
+
+  <footer>&copy; 2026 SnapStrip</footer>
+</main>
+</body>
+</html>
